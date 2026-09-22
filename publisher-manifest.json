@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "3121e24e94b8cdfb3efa2128",
+  "owner": "jaxqghhgjxu",
+  "repo": "page-c12a6d57ee5100d221572746",
+  "title": "闪电熊",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "c12a6d57ee5100d221572746",
+      "a": "闪电熊",
+      "b": "2027官方最新地址导航",
+      "entity": "闪电熊",
+      "brand": "闪电熊",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "79408aa91cdb2d7bda24dde8c276cc5d58a92622aeb58640eadc40707129db96",
+      "content": {
+        "primary_entity": "闪电熊",
+        "keyword1": "闪电熊",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选客户端，订阅才能跑得顺。",
+          "AI_CLIENTS_TITLE": "设备客户端选择",
+          "AI_CLOSING_TEXT": "选好套餐，装好客户端，闪电熊即刻出发。",
+          "AI_CLOSING_TITLE": "闪电熊订阅一步到位",
+          "AI_DESCRIPTION": "，面向需要海外加速的中文用户，提供基础版、旗舰版、团队版三档订阅：月付从 ¥15 起，年付至多节省两个月费用。设备少、流量需求低的用户适合基础版，支持 3 台设备与每月 100GB 流量；日常多设备、看流媒体和玩游戏的用户可考虑旗舰版，每月 300GB 流量、5 台设备，配有 IPLC 专线与全节点流媒体解锁；团队或多设备协作场景可用团队版，每月 1000GB 流量、20 台设备在线，并支持企业定制路由。客户端按设备类型选择，Windows、macOS、Android、iOS 与路由器均有对应方案，导入订阅链接后即可开始使用。",
+          "AI_FEATURES_INTRO": "从套餐选择、设备需求到订阅周期，三点说明。",
+          "AI_FEATURES_TITLE": "闪电熊订阅要点",
+          "AI_FEATURE_TEXT_1": "基础版 ¥15/月 100GB 三设备，旗舰版 ¥35/月 300GB 五设备，团队版 ¥85/月 1000GB 二十设备，按人数与流量挑。",
+          "AI_FEATURE_TITLE_1": "套餐按需匹配",
+          "AI_FEATURE_TEXT_2": "手机、电脑、平板各装对应客户端，路由器可按文档挂载，单账号可同时在线设备数取决于所选套餐。",
+          "AI_FEATURE_TITLE_2": "多设备客户端支持",
+          "AI_FEATURE_TEXT_3": "月付灵活试用，年付基础版 ¥150、旗舰版 ¥350、团队版 ¥850，长期使用年付更省。",
+          "AI_FEATURE_TITLE_3": "订阅周期灵活",
+          "AI_GUIDE_INTRO": "三步完成闪电熊订阅：选套餐、看适配、配置客户端。",
+          "AI_GUIDE_TITLE": "闪电熊使用三步",
+          "AI_HERO_INTRO": "闪电熊提供海外加速订阅，基础版、旗舰版、团队版覆盖单人到团队场景，月付与年付可选。按设备安装对应客户端并导入订阅，即可使用流媒体解锁、专线优化等权益，根据流量和在线设备数选套餐即可。",
+          "AI_HERO_SUBTITLE": "闪电熊加速，订阅简单上手快",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖单人至团队",
+          "AI_HIGHLIGHT_2": "年付至多节省两个月费用",
+          "AI_HIGHLIGHT_3": "按设备选择对应客户端",
+          "AI_PLANS_INTRO": "基础版适合轻度使用，旗舰版兼顾多设备与流媒体，团队版适合高流量多人在线；按设备数和月流量对比，年付可省下两个月费用。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据常用设备数量和每月流量需求，在基础版、旗舰版、团队版之间选定订阅方案。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TEXT_2": "确认手机、电脑或路由器等设备类型，查看该设备对应的客户端与适配要求。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_3": "安装对应客户端后，按客户端文档导入订阅链接，完成配置即可使用。",
+          "AI_STEP_TITLE_3": "依客户端文档配置",
+          "AI_VISUAL_TITLE": "闪电熊海外加速订阅",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB、支持 3 台设备；旗舰版每月 300GB、支持 5 台设备；团队版每月 1000GB、支持 20 台设备。按人数与流量需求选择即可。",
+          "AI_FAQ_ANSWER_2": "普通线路适合日常浏览与基础流媒体；旗舰版与团队版提供 IPLC 专线及 VIP 高带宽节点，适合游戏加速、高码率视频与企业定制路由。",
+          "AI_FAQ_ANSWER_3": "闪电熊套餐支持年付，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，长期使用年付折算月成本更低。",
+          "AI_FAQ_ANSWER_4": "在合规客户端中导入订阅链接即可使用，各平台配置方式不同，请对照对应客户端文档完成设置，不涉及额外安装来源不明的程序。",
+          "AI_FAQ_ANSWER_5": "旗舰版提供 7x24 优先工单支持，团队版配备专属客户经理，设备数量与流量不足时可随时升级套餐。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "闪电熊三档套餐在流量和设备数量上有什么区别？",
+          "AI_FAQ_QUESTION_2": "普通线路与 IPLC 专线分别适合什么场景？",
+          "AI_FAQ_QUESTION_3": "闪电熊支持年付吗，年付价格是多少？",
+          "AI_FAQ_QUESTION_4": "订阅配置需要安装额外软件吗？",
+          "AI_FAQ_QUESTION_5": "使用中遇到问题或设备超额如何获得支持？",
+          "AI_FAQ_TITLE": "闪电熊常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "uv1q5i.cn",
+    "host": "uv1q5i.cn"
+  },
+  "file_hashes": {
+    "index.html": "1e58aee3bf195045d00a2e2ee9fb26fc4d229aba4171001bad1bc8c06cfb6fde",
+    "sitemap.xml": "ad0718f28ec680abd12fcbdd42fb7992be363f495a398a855fdfe8440680d601",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "a8c41b54635b09ff1d2b2ae404fbfcf73818ddc94dc3e78d26ccbc5eb7728ab0",
+    "robots.txt": "aed394fba4cd1f4584cde1946d4e1b26bdc093334d54dd378c24c71106272c31",
+    "66270b5ae9c34c47e77e14445e35998f.txt": "08fcff7199c3138cf8b233c9e86c78a64a3bdacdecf929cccb6af6096a033fca"
+  },
+  "revision": "b6a2ab352d82852c5e1f1ca63daaa1755ee13ef37ece687c030e3d7118887184"
+}
